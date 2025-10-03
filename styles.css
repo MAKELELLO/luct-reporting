@@ -1,0 +1,273 @@
+/* --------------------------------
+   LUCT Reporting App - Modern Professional Styles
+---------------------------------*/
+
+/* Global Styles */
+body {
+  background-color: #d61ac9;
+  min-height: 100vh;
+  font-family: 'Roboto', 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+  color: #3892ed;
+  margin: 0;
+  padding: 0;
+}
+
+.container {
+  max-width: 1200px;
+  margin: auto;
+  padding: 25px;
+}
+
+/* -------------------------
+   Cards & Sections
+--------------------------*/
+.card, .form-section, .table-section, .dashboard-section {
+  border: none;
+  border-radius: 12px;
+  box-shadow: 0 8px 25px rgba(0, 0, 0, 0.15);
+  background: #13c7fe;
+  color: #37502c;
+  transition: transform 0.3s ease, box-shadow 0.3s ease;
+  padding: 20px;
+  margin-bottom: 30px; /* spacing between components */
+}
+
+.card:hover {
+  transform: translateY(-5px);
+  box-shadow: 0 12px 35px rgba(0, 0, 0, 0.2);
+}
+
+/* -------------------------
+   Buttons
+--------------------------*/
+.btn {
+  border-radius: 8px;
+  padding: 10px 24px;
+  font-weight: 600;
+  transition: all 0.3s ease;
+  text-transform: uppercase;
+  letter-spacing: 0.5px;
+  cursor: pointer;
+  border: none;
+  margin-right: 10px;
+  margin-bottom: 10px;
+}
+
+.btn-primary {
+  background: linear-gradient(135deg, #3498db, #2980b9);
+  color: #fff;
+}
+
+.btn-primary:hover {
+  background: linear-gradient(135deg, #2980b9, #21618c);
+  transform: translateY(-2px);
+  box-shadow: 0 5px 15px rgba(52, 152, 219, 0.4);
+}
+
+.btn-secondary {
+  background: linear-gradient(135deg, #e74c3c, #c0392b);
+  color: #fff;
+}
+
+.btn-secondary:hover {
+  background: linear-gradient(135deg, #c0392b, #a93226);
+  transform: translateY(-2px);
+  box-shadow: 0 5px 15px rgba(231, 76, 60, 0.4);
+}
+
+.btn-outline-success {
+  border: 2px solid #27ae60;
+  color: #27ae60;
+  background: transparent;
+}
+
+.btn-outline-success:hover {
+  background: #27ae60;
+  color: #fff;
+}
+
+/* -------------------------
+   Forms
+--------------------------*/
+.form-control, select.form-control, .form-group {
+  border-radius: 8px;
+  border: 2px solid #bdc3c7;
+  background: #ecf0f1;
+  color: #2c3e50;
+  padding: 10px;
+  transition: all 0.3s ease;
+  margin-bottom: 15px; /* spacing between inputs */
+}
+
+.form-control:focus {
+  border-color: #3498db;
+  box-shadow: 0 0 0 0.2rem rgba(52, 152, 219, 0.25);
+  outline: none;
+  background: #ffffff;
+}
+
+.form-control::placeholder {
+  color: #7f8c8d;
+}
+
+/* Select */
+select.form-control {
+  appearance: none;
+  background: #ecf0f1;
+  color: #2c3e50;
+  padding-right: 1rem;
+}
+
+select.form-control option {
+  background: #ffffff;
+  color: #2c3e50;
+}
+
+/* -------------------------
+   Navigation Bar
+--------------------------*/
+.nav {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  background: #34495e;
+  border-radius: 12px;
+  padding: 12px 25px;
+  box-shadow: 0 4px 15px rgba(0, 0, 0, 0.15);
+  margin-bottom: 30px;
+}
+
+.nav a {
+  color: #ecf0f1;
+  font-weight: 500;
+  margin: 0 15px;
+  text-decoration: none;
+  transition: color 0.3s ease;
+}
+
+.nav a:hover {
+  color: #3498db;
+}
+
+.nav button {
+  background: transparent;
+  border: 1px solid #ecf0f1;
+  color: #ecf0f1;
+  padding: 6px 14px;
+  border-radius: 6px;
+  transition: all 0.3s ease;
+}
+
+.nav button:hover {
+  background: #e74c3c;
+  border-color: #e74c3c;
+}
+
+/* -------------------------
+   Headings
+--------------------------*/
+h1, h2, h3, h4, h5, h6 {
+  color: #2c3e50;
+  font-weight: 700;
+  margin-top: 20px;
+  margin-bottom: 15px;
+}
+
+h5 {
+  border-bottom: 2px solid #3498db;
+  padding-bottom: 8px;
+}
+
+/* -------------------------
+   Borders & Text
+--------------------------*/
+.border {
+  border: 1px solid #bdc3c7 !important;
+  border-radius: 8px !important;
+}
+
+.text-success {
+  color: #27ae60 !important;
+  font-weight: 600;
+}
+
+.text-danger {
+  color: #e74c3c !important;
+  font-weight: 600;
+}
+
+/* -------------------------
+   Tables
+--------------------------*/
+table {
+  width: 100%;
+  border-collapse: collapse;
+  margin-bottom: 25px;
+}
+
+table th, table td {
+  border: 1px solid #bdc3c7;
+  padding: 10px;
+  text-align: left;
+}
+
+table th {
+  background: #3498db;
+  color: #fff;
+}
+
+table tr:nth-child(even) {
+  background: #f4f6f8;
+}
+
+/* -------------------------
+   Auth Container (Login/Register spacing)
+--------------------------*/
+.auth-container {
+  display: flex;
+  flex-direction: column; /* stacked vertically */
+  gap: 30px; /* vertical space between Login/Register */
+  max-width: 400px;
+  margin: 50px auto; /* center on page */
+}
+
+/* Optional: side by side on larger screens */
+@media (min-width: 768px) {
+  .auth-container {
+    flex-direction: row;
+    gap: 50px; /* horizontal spacing */
+    justify-content: center;
+  }
+}
+
+/* -------------------------
+   Responsive Adjustments
+--------------------------*/
+@media (max-width: 768px) {
+  .nav {
+    flex-direction: column;
+    align-items: center;
+  }
+
+  .nav a {
+    margin: 5px 0;
+  }
+
+  .d-flex {
+    flex-direction: column;
+  }
+
+  .btn {
+    width: 100%;
+    margin-bottom: 10px;
+  }
+
+  .card, .form-section, .table-section, .dashboard-section {
+    margin-bottom: 20px;
+    padding: 15px;
+  }
+
+  .form-control, select.form-control, .form-group {
+    margin-bottom: 12px;
+  }
+}
